@@ -3,7 +3,8 @@ export const profile = {
   location: 'Sultanpur, Uttar Pradesh, India',
   github: 'https://github.com/Anshu374-Verma?tab=repositories',
   linkedin: 'https://www.linkedin.com/in/anshu-verma-49b484362/',
-  resume: './assets/Anshu_Verma_Resume.pdf', photo: './assets/anshu.webp',
+photo: './assets/anshu.webp',
+resume: './assets/Anshu_Verma_Resume.pdf',
 };
 const repo = 'https://github.com/Anshu374-Verma/';
 export const projects = [
